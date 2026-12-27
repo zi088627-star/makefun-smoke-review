@@ -1,4 +1,6 @@
 ![make.fun](https://make.fun/badge/u-bryanphan-smoke-detector-restaurant-review-39152b5f.svg)
+![rank](https://make.fun/badge/u-bryanphan-smoke-detector-restaurant-review-39152b5f/zi088627-star/makefun-smoke-review/rank.svg)
+![reward](https://make.fun/badge/u-bryanphan-smoke-detector-restaurant-review-39152b5f/zi088627-star/makefun-smoke-review/reward.svg)
 
 # Smoke Review
 
